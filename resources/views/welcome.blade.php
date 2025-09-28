@@ -1,5 +1,6 @@
 <x-app-layout>
-    <div class="relative flex items-top justify-center min-h-screen bg-gray-100 dark:bg-gray-900 sm:items-center py-4 sm:pt-0">
+    <div
+        class="relative flex items-top justify-center min-h-screen bg-gray-100 dark:bg-gray-900 sm:items-center py-4 sm:pt-0">
         <div class="max-w-6xl mx-auto sm:px-6 lg:px-8">
             <div class="flex justify-center pt-8 sm:justify-start sm:pt-0">
                 Hello World
@@ -15,11 +16,12 @@
                         function(position) {
                             const lat = position.coords.latitude;
                             const lng = position.coords.longitude;
-                            
+
                             console.log('Coordinates:', lat, lng);
-                            
+
                             // Use reverse geocoding to get postal code
-                            fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lng}&localityLanguage=sk`)
+                            fetch(
+                                    `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lng}&localityLanguage=sk`)
                                 .then(response => response.json())
                                 .then(data => {
                                     const postalCode = data.postcode || data.postalCode;
@@ -28,9 +30,10 @@
                                 })
                                 .catch(error => {
                                     console.error('Error getting postal code:', error);
-                                    
+
                                     // Fallback - try OpenStreetMap Nominatim API
-                                    fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}&addressdetails=1`)
+                                    fetch(
+                                            `https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}&addressdetails=1`)
                                         .then(response => response.json())
                                         .then(data => {
                                             const postalCode = data.address?.postcode;
@@ -44,7 +47,7 @@
                         },
                         function(error) {
                             console.error('Geolocation error:', error.message);
-                            switch(error.code) {
+                            switch (error.code) {
                                 case error.PERMISSION_DENIED:
                                     console.log('User denied the request for Geolocation.');
                                     break;
@@ -58,8 +61,7 @@
                                     console.log('An unknown error occurred.');
                                     break;
                             }
-                        },
-                        {
+                        }, {
                             enableHighAccuracy: true,
                             timeout: 10000,
                             maximumAge: 600000
@@ -69,7 +71,7 @@
                     console.log('Geolocation is not supported by this browser.');
                 }
             }
-            
+
             // Auto-run when page loads
             document.addEventListener('DOMContentLoaded', function() {
                 getUserPostalCode();
