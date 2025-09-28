@@ -6159,16 +6159,16 @@
         },
         {
             "name": "websystem-sro/gls-map-widget",
-            "version": "v1.0.1",
+            "version": "v1.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WebSystem-studio/laravel-gls-map-widget.git",
-                "reference": "7cdddba4e08da14a93311c27f3a1b58adda34f09"
+                "reference": "35ea52a8ffd80f6e46a1820c83d2be56b484dfcf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WebSystem-studio/laravel-gls-map-widget/zipball/7cdddba4e08da14a93311c27f3a1b58adda34f09",
-                "reference": "7cdddba4e08da14a93311c27f3a1b58adda34f09",
+                "url": "https://api.github.com/repos/WebSystem-studio/laravel-gls-map-widget/zipball/35ea52a8ffd80f6e46a1820c83d2be56b484dfcf",
+                "reference": "35ea52a8ffd80f6e46a1820c83d2be56b484dfcf",
                 "shasum": ""
             },
             "require": {
@@ -6226,7 +6226,7 @@
             ],
             "support": {
                 "issues": "https://github.com/WebSystem-studio/laravel-gls-map-widget/issues",
-                "source": "https://github.com/WebSystem-studio/laravel-gls-map-widget/tree/v1.0.1"
+                "source": "https://github.com/WebSystem-studio/laravel-gls-map-widget/tree/v1.0.5"
             },
             "funding": [
                 {
@@ -6234,7 +6234,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-09-28T12:15:53+00:00"
+            "time": "2025-09-28T14:00:24+00:00"
         }
     ],
     "packages-dev": [
